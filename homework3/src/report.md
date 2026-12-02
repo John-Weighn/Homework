@@ -1,4 +1,4 @@
-# 請填寫學號
+# 41443126
 
 Homework 3：Polynomial（多項式）
 
