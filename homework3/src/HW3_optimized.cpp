@@ -14,7 +14,6 @@ template <class T> class Chain;
 template <class T> class ChainIterator;
 template <class T> class CircularListWithHeader;
 template <class T> class Polynomial;
-
 template <class T>
 class ChainNode {
     friend class Chain<T>;
